@@ -14,5 +14,9 @@ What if you want it to run invisibly on your computer whenever it starts and shu
 
 Enter BedrockService, the little control program that performs just that task for you.
 
+NEW!!!  Now BedrockService will also backup your worlds folder on schedule
+
 [[Installation]]
-[[Configuration]]
+***
+
+[[Backup]]
