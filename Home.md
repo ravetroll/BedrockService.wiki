@@ -16,7 +16,6 @@ Enter BedrockService, the little control program that performs just that task fo
 
 NEW!!!  Now BedrockService will also backup your worlds folder on schedule
 
-[[Installation]]
-***
+* [[Installation]]
 
-[[Backup]]
+* [[Backup]]
