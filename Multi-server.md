@@ -1,0 +1,1 @@
+It is possible to run more than one copy of bedrock_server.exe on a single machine
