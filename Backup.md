@@ -10,7 +10,7 @@ There is a single BackupConfig section defined in the app.config file.  It has t
 #### BackupOn
 
 The default value is:
-`<BackupOn>true</BackupOn>`
+`<BackupOn>false</BackupOn>`
 
 If the value is "true" then backups are turned on.  If the value is "false" backups are turned off.
 
