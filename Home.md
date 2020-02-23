@@ -14,7 +14,9 @@ What if you want it to run invisibly on your computer whenever it starts and shu
 
 Enter BedrockService, the little control program that performs just that task for you.
 
-Bedrock Service has a backup facility which when turned on will backup your worlds file for you.
+BedrockService has a backup facility which when turned on will backup your worlds file for you.
+
+BedrockService will run multiple worlds for you with multi-server configuration
 
 * [[Installation]]
 
