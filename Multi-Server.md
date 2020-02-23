@@ -14,7 +14,7 @@ You can configure multiple servers to be run by BedrockService by specifying mul
       <BackupFolderName>BedrockServiceBackup</BackupFolderName>
     </ServerConfig>`
 
-Its is really important to ensure that you have no conflicts between the ports specified for your multiple servers and each must have a unique server name too.  These are configured in your bedrock_server.exe root directories in the file server.properties.  Take time to ensure that you get this right.  These are the names of those config items
+Its is really important to ensure that you have no conflicts between the ports specified for your multiple servers and each must have a unique server name too.  These are configured in your bedrock_server.exe root directories in the file named server.properties.  Take time to ensure that you get this right.  These are the names of those config items:
 
 * server-name
 * server-port
@@ -23,4 +23,6 @@ Its is really important to ensure that you have no conflicts between the ports s
 
 BedrockService will identify your primary server by its port configuration and make sure it starts first.  It will also make checks to make sure you do not have duplicate ports and server names and if it finds any, it will exit with an exception that you will be able to find in the Windows Event viewer.
 
-BedrockService has been tested running 5 simultaneous bedrock_server.exe instances.  YMMV
+BedrockService has been tested running 5 simultaneous bedrock_server.exe instances.  YMMV.
+
+**NB! Make sure each instance of bedrock_server.exe runs correctly by running it manually before trying to run it from BedrockService**
