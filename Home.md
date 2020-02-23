@@ -20,4 +20,4 @@ Bedrock Service has a backup facility which when turned on will backup your worl
 
 * [[Backup]]
 
-* [[Multi_server]]
+* [[Multi Server]]
