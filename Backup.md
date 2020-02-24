@@ -2,7 +2,7 @@ The built in backup functionality will save your **worlds** folder to a backup f
 
 ## Configuration
 
-Configuration happens in the BedrockService.exe.config file in the <settings> section.
+Configuration happens in the BedrockService.exe.config file in the `<settings>` section.
 
 ### BackupConfig section
 There is a single BackupConfig section defined in the app.config file.  It has two elements:
