@@ -1,5 +1,8 @@
 The built in backup functionality will save your **worlds** folder to a backup folder of your choosing at a configurable frequency. The timing of the backup occurs at the interval specified in the app.config file.  When a backup takes place, the managed bedrock_service.exe(s) is(are) ordered to shutdown, the backup(s) is taken, and bedrock_service.exe(s) is(are) restarted.  Understandably for about 10 seconds around the backup time the bedrock_server.exe(s) will not be running and any players connected to it(them) will be disconnected.
 
+**NEW** 
+We have added a cron format backup scheduler.  This does not replace the old minute based scheduler so you can continue using it with no changes. Just make sure the BackupIntervalCron settings is blank like this: `<BackupIntervalCron></BackupIntervalCron>` or you will have both backup schedulers working at the same time.  If you want to use the cron format scheduler make sure the minute based scheduler is set to zero like this: `<BackupIntervalMinutes>0</BackupIntervalMinutes>` .  For assistance in how to configure the crom schedule have a look at this site [https://crontab.guru/](https://crontab.guru/) that lets you test various schedules so you can make one that suits your requirements.
+
 ## Configuration
 
 Configuration happens in the BedrockService.exe.config file in the `<settings>` section.
@@ -19,6 +22,12 @@ If the value is "true" then backups are turned on.  If the value is "false" back
 The default value is:
 
 `<BackupIntervalMinutes>1440</BackupIntervalMinutes>`  which equates to one backup per day.
+
+#### BackupIntervalCron
+
+The default value is:
+
+`<BackupIntervalCron>0 1 * * *</BackupIntervalCron>    <!-- See https://crontab.guru/ for assistance in how to write cron strings--> `
 
 ### ServerConfig section
 
