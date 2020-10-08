@@ -21,7 +21,7 @@ If the value is "true" then backups are turned on.  If the value is "false" back
 
 The default value is:
 
-`<BackupIntervalMinutes>1440</BackupIntervalMinutes>`  which equates to one backup per day.
+`<BackupIntervalMinutes>0</BackupIntervalMinutes>`  which equates to one backup per day.
 
 #### BackupIntervalCron
 
