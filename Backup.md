@@ -28,6 +28,7 @@ The default value is:
 The default value is:
 
 `<BackupIntervalCron>0 1 * * *</BackupIntervalCron>` This means backup every day at 1am.    
+
 See [https://crontab.guru/](https://crontab.guru/) for assistance in how to write cron string
 
 ### ServerConfig section
