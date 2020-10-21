@@ -25,3 +25,5 @@ BedrockService will run multiple worlds for you with multi-server configuration
 * [[Multi Server]]
 
 * [[Startup Commands]]
+
+* [[Client Console]]
