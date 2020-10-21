@@ -12,3 +12,4 @@ There is a `<ServerConfig>` section defined in the app.config file for each inst
 The default value is:
 `<WCFPortNumber>19134</BackupOnWCFPortNumber>`
 
+Make sure you do not have repeated port numbers in your config file, and check your server.properties file for each server to make sure the ports specified for bedrock_server.exe do not conflict with the WCF port numbers.
