@@ -3,7 +3,7 @@ Once the service is running you may wish to issue commands to individual instanc
 Configuration is performed for each server via the ServerConfig section of the config file
 
       <ServerConfig>
-      <BedrockServerExeLocation>C:\Program Files (x86)\Bedrock\BedrockServer\bedrock_server.exe</BedrockServerExeLocation>
-      <WCFPortNumber>19134</WCFPortNumber>
-      <BackupFolderName>BedrockServiceBackup</BackupFolderName>      
+           <BedrockServerExeLocation>C:\Program Files (x86)\Bedrock\BedrockServer\bedrock_server.exe</BedrockServerExeLocation>
+           <WCFPortNumber>19134</WCFPortNumber>
+           <BackupFolderName>BedrockServiceBackup</BackupFolderName>      
       </ServerConfig> 
