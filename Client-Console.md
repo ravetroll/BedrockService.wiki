@@ -27,14 +27,14 @@ The default value is:
 Set this port to the corresponding port as defined in the server configuration.
 
 ## Passing parameters automatically
-You can use external scripts/apps to pass parameters to BerockClient.exe without having to open the client and type them manually. These commands must begin with a hyphen (`-`) and it is allowed to send as many as you want. 
+You can use external scripts/apps to pass parameters to BedrockClient.exe without having to open the client and type them manually. These commands must begin with a hyphen (`-`) and it is allowed to send as many as you want. 
 
 Example:
 
-`c:\folder\path\BeckrockClient.exe -stop`
+`C:\folder\path\BeckrockClient.exe -stop`
 
 This will send the "stop" command to the servers currently running.
 
 To send multiple words as one command, you must place the entire command to be run inside quotes, starting each with a hyphen:
 
-`c:\folder\path\BedrockClient.exe -"say spawning boss" -"difficulty 3" -"summon EnderDragon 0 0 0"`
+`C:\folder\path\BedrockClient.exe -"say spawning boss" -"difficulty 3" -"summon EnderDragon 0 0 0"`
