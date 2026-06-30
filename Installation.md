@@ -1,6 +1,6 @@
 Unzip the BedrockService.exe zip to a directory on your computer.
 
-You have to put the path to your copy of bedrock_server.exe in the BedrockService.exe.config file. Make sure you have run your bedrock server in console mode first to be sure it works.
+You have to put the path to your copy of bedrock_server.exe in the **settings.config** file (next to BedrockService.exe). Make sure you have run your bedrock server in console mode first to be sure it works. Settings live in this separate file so that updating BedrockService (which overwrites BedrockService.exe.config) does not wipe them &ndash; keep your settings.config when you upgrade.
 
 You need to give permissions to SYSTEM to Modify both the directory with BedrockService as well as the directory containing bedrock_server.exe
 

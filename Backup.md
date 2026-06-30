@@ -1,14 +1,13 @@
-The built in backup functionality will save your **worlds** folder to a backup folder of your choosing at a configurable frequency. The timing of the backup occurs at the interval specified in the app.config file.  When a backup takes place, the managed bedrock_service.exe(s) is(are) ordered to shutdown, the backup(s) is taken, and bedrock_service.exe(s) is(are) restarted.  Understandably for about 10 seconds around the backup time the bedrock_server.exe(s) will not be running and any players connected to it(them) will be disconnected.
+The built in backup functionality saves your **worlds** folder to a backup folder of your choosing at a configurable frequency, set in the settings.config file. Backups are taken while the bedrock_server.exe(s) stay running, so connected players are not disconnected.
 
-**NEW** 
-We have added a cron format backup scheduler.  This does not replace the old minute based scheduler so you can continue using it with no changes. Just make sure the BackupIntervalCron settings is blank like this: `<BackupIntervalCron></BackupIntervalCron>` or you will have both backup schedulers working at the same time.  If you want to use the cron format scheduler make sure the minute based scheduler is set to zero like this: `<BackupIntervalMinutes>0</BackupIntervalMinutes>` .  For assistance in how to configure the cron schedule have a look at this site [https://crontab.guru/](https://crontab.guru/) that lets you test various schedules so you can make one that suits your requirements.
+Two scheduling options are available: a minute based interval and a cron expression. Use only one at a time. To use the cron scheduler, set the minute based scheduler to zero like this: `<BackupIntervalMinutes>0</BackupIntervalMinutes>`. To use the minute based scheduler, leave the cron setting blank like this: `<BackupIntervalCron></BackupIntervalCron>`. If both are set, both schedulers run at the same time. See [https://crontab.guru/](https://crontab.guru/) for assistance writing and testing cron expressions.
 
 ## Configuration
 
-Configuration happens in the BedrockService.exe.config file in the `<settings>` section.
+Configuration happens in the settings.config file in the `<settings>` section.
 
 ### BackupConfig section
-There is a single BackupConfig section defined in the app.config file.  It has two elements:
+There is a single BackupConfig section defined in the settings.config file.  It has three elements:
 
 #### BackupOn
 

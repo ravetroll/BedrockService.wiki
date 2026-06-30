@@ -2,10 +2,10 @@ Once the service is running you may wish to issue commands to individual instanc
 
 ## Server Configuration
 
-Configuration happens in the BedrockService.exe.config file in the `<settings>` section.
+Configuration happens in the settings.config file in the `<settings>` section.
 
 ### ServerConfig section
-There is a `<ServerConfig>` section defined in the BedrockService.exe.config file for each instance of bedrock_server.exe.
+There is a `<ServerConfig>` section defined in the settings.config file for each instance of bedrock_server.exe.
 
 #### WCFPortNumber
 
